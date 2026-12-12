@@ -1,0 +1,1377 @@
+{
+ "shop": "QuickPick",
+ "ask_lang": "Welcome to {shop}! Please choose your language:\n1. English\n2. हिन्दी (Hindi)\n3. தமிழ் (Tamil)\nReply 1, 2 or 3.",
+ "catalog": [
+  [
+   "TOM",
+   "Tomato",
+   "टमाटर",
+   "தக்காளி",
+   "kg",
+   40,
+   20,
+   [
+    "tomatoes"
+   ]
+  ],
+  [
+   "ONI",
+   "Onion",
+   "प्याज",
+   "வெங்காயம்",
+   "kg",
+   35,
+   25,
+   [
+    "onions"
+   ]
+  ],
+  [
+   "POT",
+   "Potato",
+   "आलू",
+   "உருளைக்கிழங்கு",
+   "kg",
+   30,
+   30,
+   [
+    "potatoes"
+   ]
+  ],
+  [
+   "CAR",
+   "Carrot",
+   "गाजर",
+   "கேரட்",
+   "kg",
+   55,
+   12,
+   [
+    "carrots"
+   ]
+  ],
+  [
+   "SPI",
+   "Spinach",
+   "पालक",
+   "கீரை",
+   "kg",
+   40,
+   8,
+   []
+  ],
+  [
+   "CHI",
+   "Green chilli",
+   "हरी मिर्च",
+   "பச்சை மிளகாய்",
+   "kg",
+   80,
+   5,
+   [
+    "chilli",
+    "chili"
+   ]
+  ],
+  [
+   "GAR",
+   "Garlic",
+   "लहसुन",
+   "பூண்டு",
+   "kg",
+   220,
+   6,
+   []
+  ],
+  [
+   "GIN",
+   "Ginger",
+   "अदरक",
+   "இஞ்சி",
+   "kg",
+   160,
+   6,
+   []
+  ],
+  [
+   "BAN",
+   "Banana",
+   "केला",
+   "வாழைப்பழம்",
+   "dozen",
+   60,
+   6,
+   [
+    "bananas"
+   ]
+  ],
+  [
+   "APP",
+   "Apple",
+   "सेब",
+   "ஆப்பிள்",
+   "kg",
+   180,
+   15,
+   [
+    "apples"
+   ]
+  ],
+  [
+   "ORA",
+   "Orange",
+   "संतरा",
+   "ஆரஞ்சு",
+   "kg",
+   90,
+   12,
+   [
+    "oranges"
+   ]
+  ],
+  [
+   "LEM",
+   "Lemon",
+   "नींबू",
+   "எலுமிச்சை",
+   "dozen",
+   48,
+   8,
+   [
+    "lemons"
+   ]
+  ],
+  [
+   "MLK",
+   "Milk",
+   "दूध",
+   "பால்",
+   "l",
+   56,
+   30,
+   []
+  ],
+  [
+   "CUR",
+   "Curd",
+   "दही",
+   "தயிர்",
+   "kg",
+   70,
+   10,
+   [
+    "yogurt"
+   ]
+  ],
+  [
+   "BUT",
+   "Butter",
+   "मक्खन",
+   "வெண்ணெய்",
+   "kg",
+   540,
+   4,
+   []
+  ],
+  [
+   "PAN",
+   "Paneer",
+   "पनीर",
+   "பனீர்",
+   "kg",
+   380,
+   3,
+   []
+  ],
+  [
+   "EGG",
+   "Eggs",
+   "अंडे",
+   "முட்டை",
+   "dozen",
+   84,
+   12,
+   [
+    "egg",
+    "अंडा"
+   ]
+  ],
+  [
+   "RIC",
+   "Rice",
+   "चावल",
+   "அரிசி",
+   "kg",
+   62,
+   50,
+   []
+  ],
+  [
+   "FLO",
+   "Wheat flour",
+   "आटा",
+   "கோதுமை மாவு",
+   "kg",
+   48,
+   40,
+   [
+    "flour"
+   ]
+  ],
+  [
+   "DAL",
+   "Toor dal",
+   "अरहर दाल",
+   "துவரம் பருப்பு",
+   "kg",
+   150,
+   20,
+   [
+    "dal"
+   ]
+  ],
+  [
+   "SUG",
+   "Sugar",
+   "चीनी",
+   "சர்க்கரை",
+   "kg",
+   45,
+   30,
+   []
+  ],
+  [
+   "SAL",
+   "Salt",
+   "नमक",
+   "உப்பு",
+   "kg",
+   22,
+   25,
+   []
+  ],
+  [
+   "OIL",
+   "Cooking oil",
+   "तेल",
+   "எண்ணெய்",
+   "l",
+   160,
+   20,
+   [
+    "oil"
+   ]
+  ],
+  [
+   "TEA",
+   "Tea powder",
+   "चायपत्ती",
+   "தேயிலை",
+   "kg",
+   420,
+   6,
+   [
+    "tea"
+   ]
+  ],
+  [
+   "COF",
+   "Coffee powder",
+   "कॉफी",
+   "காபி",
+   "kg",
+   800,
+   4,
+   [
+    "coffee"
+   ]
+  ],
+  [
+   "BRD",
+   "Bread",
+   "ब्रेड",
+   "பிரெட்",
+   "pc",
+   45,
+   15,
+   []
+  ],
+  [
+   "BIS",
+   "Biscuits",
+   "बिस्कुट",
+   "பிஸ்கட்",
+   "pc",
+   30,
+   40,
+   [
+    "biscuit"
+   ]
+  ],
+  [
+   "NOO",
+   "Noodles",
+   "नूडल्स",
+   "நூடுல்ஸ்",
+   "pc",
+   14,
+   50,
+   [
+    "noodle"
+   ]
+  ]
+ ],
+ "units": {
+  "kg": [
+   "kg",
+   "kgs",
+   "kilo",
+   "किलो",
+   "கிலோ"
+  ],
+  "g": [
+   "g",
+   "gm",
+   "gram",
+   "grams",
+   "ग्राम",
+   "கிராம்"
+  ],
+  "dozen": [
+   "dozen",
+   "doz",
+   "दर्जन",
+   "டஜன்"
+  ],
+  "l": [
+   "l",
+   "litre",
+   "litres",
+   "liter",
+   "liters",
+   "लीटर",
+   "லிட்டர்"
+  ],
+  "ml": [
+   "ml",
+   "मिली",
+   "மிலி"
+  ],
+  "pc": [
+   "pc",
+   "pcs",
+   "piece",
+   "pieces",
+   "packet",
+   "packets",
+   "पैकेट",
+   "பாக்கெட்"
+  ]
+ },
+ "words": {
+  "0.5": [
+   "half",
+   "आधा",
+   "அரை"
+  ],
+  "1": [
+   "one",
+   "a",
+   "एक",
+   "ஒரு"
+  ],
+  "2": [
+   "two",
+   "दो",
+   "இரண்டு"
+  ],
+  "3": [
+   "three",
+   "तीन",
+   "மூன்று"
+  ],
+  "4": [
+   "four",
+   "चार",
+   "நான்கு"
+  ],
+  "5": [
+   "five",
+   "पांच",
+   "ஐந்து"
+  ]
+ },
+ "stop": [
+  "of",
+  "please",
+  "need",
+  "want",
+  "give",
+  "me",
+  "send",
+  "i",
+  "to",
+  "the",
+  "by",
+  "in",
+  "at",
+  "for",
+  "कृपया",
+  "चाहिए",
+  "का",
+  "की",
+  "के",
+  "தயவுசெய்து",
+  "வேண்டும்",
+  "add",
+  "also",
+  "plus",
+  "जोड़ें",
+  "जोड़ो",
+  "சேர்",
+  "சேருங்கள்",
+  "now",
+  "asap",
+  "express",
+  "am",
+  "pm",
+  "तुरंत",
+  "உடனே"
+ ],
+ "slots": {
+  "today": [
+   "today",
+   "tonight",
+   "आज",
+   "இன்று"
+  ],
+  "tomorrow": [
+   "tomorrow",
+   "कल",
+   "நாளை"
+  ],
+  "morning": [
+   "morning",
+   "सुबह",
+   "காலை"
+  ],
+  "afternoon": [
+   "afternoon",
+   "दोपहर",
+   "மதியம்"
+  ],
+  "evening": [
+   "evening",
+   "शाम",
+   "மாலை"
+  ]
+ },
+ "hours": {
+  "morning": "8-10 AM",
+  "afternoon": "12-2 PM",
+  "evening": "5-7 PM"
+ },
+ "cmd": {
+  "yes": [
+   "confirm",
+   "yes",
+   "y",
+   "ok",
+   "okay",
+   "हाँ",
+   "हां",
+   "पुष्टि",
+   "ठीक",
+   "ஆம்",
+   "உறுதி",
+   "சரி"
+  ],
+  "no": [
+   "cancel",
+   "stop",
+   "रद्द",
+   "ரத்து"
+  ],
+  "lang": [
+   "language",
+   "भाषा",
+   "மொழி"
+  ],
+  "rightsize": [
+   "right-size",
+   "rightsize",
+   "right size",
+   "trim",
+   "सही मात्रा",
+   "சரியான அளவு"
+  ],
+  "remove": [
+   "remove",
+   "delete",
+   "हटाओ",
+   "हटाएं",
+   "नीक्कु",
+   "நீக்கு",
+   "நீக்குங்கள்"
+  ],
+  "people": [
+   "household",
+   "family",
+   "people",
+   "परिवार",
+   "குடும்பம்"
+  ],
+  "resched": [
+   "reschedule",
+   "change time",
+   "change slot",
+   "समय बदलें",
+   "समय बदलो",
+   "நேரம் மாற்று",
+   "நேரத்தை மாற்று"
+  ],
+  "now": [
+   "now",
+   "asap",
+   "express",
+   "तुरंत",
+   "உடனே"
+  ],
+  "addr": [
+   "address",
+   "deliver to",
+   "पता",
+   "முகவரி"
+  ],
+  "next": [
+   "done",
+   "checkout",
+   "that's all",
+   "thats all",
+   "next",
+   "proceed",
+   "बस",
+   "हो गया",
+   "आगे",
+   "முடிந்தது",
+   "அவ்வளவுதான்",
+   "அடுத்து"
+  ],
+  "back": [
+   "back",
+   "edit",
+   "वापस",
+   "பின்"
+  ]
+ },
+ "langs": {
+  "en": [
+   "1",
+   "english",
+   "en"
+  ],
+  "hi": [
+   "2",
+   "hindi",
+   "हिन्दी",
+   "हिंदी",
+   "hi"
+  ],
+  "ta": [
+   "3",
+   "tamil",
+   "தமிழ்",
+   "ta"
+  ]
+ },
+ "msg": {
+  "en": {
+   "hello": "Welcome to QuickPick! Send your grocery list, for example: 2 kg tomato, 1 dozen eggs. Say DONE when your list is complete. To switch to Hindi or Tamil, type LANGUAGE.",
+   "order_h": "Your cart so far:",
+   "total": "Total",
+   "delivery": "Delivery",
+   "partial": "(partial stock)",
+   "oos": "Sorry, not available right now: {items}. Here's your updated cart:",
+   "unk": "Not in our store",
+   "ask_confirm": "Reply CONFIRM to place the order, or CANCEL.",
+   "cancelled": "Order cancelled. Send a new list anytime.",
+   "expired": "Your 15-minute hold ended and the items were released. Please send your order again.",
+   "none": "Sorry, I couldn't find those items in our store.",
+   "pay_wait": "Please pay using the link above, or reply CANCEL.",
+   "pay_here": "Tap the pay button on the right.",
+   "invoice": "INVOICE",
+   "pay_link": "Pay (UPI)",
+   "hold": "Stock is held for 15 minutes.",
+   "paid": "Payment received for {id}. Thank you for shopping with QuickPick! We are packing your order.",
+   "delivered": "Delivered. Thank you!",
+   "today": "Today",
+   "tomorrow": "Tomorrow",
+   "morning": "morning",
+   "afternoon": "afternoon",
+   "evening": "evening",
+   "kg": "kg",
+   "g": "g",
+   "dozen": "dozen",
+   "l": "L",
+   "ml": "ml",
+   "pc": "pc",
+   "ui_shelf": "Shelf (live stock)",
+   "ui_order": "Your order",
+   "ui_delivery": "Delivery",
+   "ui_owner": "Shop owner view",
+   "ui_pay": "Pay with UPI (mock)",
+   "ui_expire": "Expire 15-min hold",
+   "ui_replay": "Replay payment event",
+   "ui_send": "Send",
+   "ui_ph": "Type your order",
+   "ui_empty": "Nothing yet. Send a list in the chat.",
+   "ui_dup": "Replayed event ignored: you were not charged twice.",
+   "ui_refund": "Paid after the hold ended and stock was taken. Refund due.",
+   "restock": "Restock",
+   "left": "left",
+   "steps": [
+    "Paid",
+    "Packed",
+    "On the way",
+    "Delivered"
+   ],
+   "stats": [
+    "orders paid",
+    "revenue",
+    "low stock"
+   ],
+   "samples": [
+    [
+     "Messy order",
+     "2 kg tomatto, 1 dozen eggs and 500g paneer tomorrow evening"
+    ],
+    [
+     "Add garlic",
+     "add garlic"
+    ],
+    [
+     "Too much paneer",
+     "5 kg paneer"
+    ],
+    [
+     "Too much tomato",
+     "6 kg tomato"
+    ],
+    [
+     "Right-size",
+     "right-size"
+    ],
+    [
+     "Reschedule",
+     "reschedule tomorrow 8 am"
+    ],
+    [
+     "Address",
+     "address work"
+    ]
+   ],
+   "cart_empty": "Your cart is empty. Tell me what you'd like.",
+   "removed": "Removed: {items}.",
+   "not_in_cart": "Not in your cart: {items}.",
+   "fc_warn": "Heads up for {n} people: {items} may go to waste. Reply RIGHT-SIZE and I'll trim it.",
+   "fc_done": "Right-sized for {n} people. Less waste, and you save ₹{saved}.",
+   "fc_ok": "Nothing to trim. Your cart already suits {n} people.",
+   "people": "Got it, planning for {n} people.",
+   "ui_fc": "Freshness Clock",
+   "ui_fc_sub": "Bars show how long your household takes to use each item. The line marks when it stops being fresh.",
+   "ui_people": "People at home",
+   "ui_trim": "Right-size my cart",
+   "ui_fc_empty": "Add items to see how long they'll stay fresh.",
+   "fc_use": "use within {d} days",
+   "fc_first": "cook first",
+   "fc_waste": "may waste",
+   "packed_msg": "Order {id} is packed. We're assigning a delivery partner.",
+   "rider_msg": "{rider} is on the way with your order. Arriving in about {eta} min.",
+   "ui_rider": "Delivery partner",
+   "ui_eta": "Arriving in {eta} min",
+   "ui_ff": "Fast-forward (demo)",
+   "ui_wait_rider": "Assigning a delivery partner…",
+   "resched_ok": "Done. Your delivery is now {slot}.",
+   "resched_ask": "Which time suits you? For example: reschedule tomorrow 8 am, or reschedule now for express delivery.",
+   "resched_late": "Your order is already on its way, so the time can't be changed now.",
+   "resched_none": "You don't have an order to reschedule yet.",
+   "sched_msg": "Scheduled for {slot}. We'll assign a delivery partner then.",
+   "ui_resched": "Change delivery time",
+   "ui_update": "Update",
+   "express_in": "Express, in about {eta} min",
+   "deliver_to": "Deliver to",
+   "addr_set": "Delivering to {label}: {loc} {pin}.",
+   "addr_far": "Sorry, we don't deliver to {pin} yet. Please choose another address.",
+   "addr_list": "Choose an address (reply with its name or number):",
+   "ui_addr": "Delivery address",
+   "ui_speed": "Demo speed",
+   "ui_skip": "Skip to next stage",
+   "ui_by": "Delivery by {t}",
+   "ui_now": "Express (now)",
+   "ui_cust": "Customer sees this",
+   "ui_ownertag": "Shop owner only",
+   "ui_na": "not serviceable yet",
+   "ask_more": "Add more items, or say DONE when your list is complete.",
+   "ask_time": "Your cart is ready. When would you like it delivered? Express (about {eta} min) or a time slot, for example: tomorrow 8 am.",
+   "chip_done": "That's all",
+   "chip_confirm": "Confirm order",
+   "chip_cancel": "Cancel",
+   "bill": "Bill",
+   "bill_no": "Bill no.",
+   "bill_date": "Date",
+   "bill_item": "Item",
+   "bill_qty": "Qty",
+   "bill_rate": "Rate",
+   "bill_amt": "Amount",
+   "bill_delivery": "Delivery fee",
+   "bill_free": "Free",
+   "bill_paid": "Paid via UPI",
+   "bill_thanks": "Thank you for shopping with QuickPick!",
+   "bill_thanks2": "We hope your groceries arrive fresh and on time. See you again soon.",
+   "bill_seal": "Official seal",
+   "bill_note": "This is a computer-generated bill and needs no signature.",
+   "bill_ready": "Your bill is ready. Tap View bill to see it.",
+   "ui_bill": "View bill",
+   "ui_print": "Print / save as PDF",
+   "ui_close": "Close",
+   "addr_other": "Other (enter my own address)",
+   "addr_custom_ask": "Please type your full address and end it with a 6-digit pincode, for example: {example}. We deliver in pincodes {lo} to {hi}.",
+   "ui_pdf": "Download bill (PDF)",
+   "bill_err": "We couldn't save the file here. Please open this page in a browser and try again.",
+   "ui_tab_c": "Customer view",
+   "ui_ok": "OK",
+   "ui_catalog": "Catalogue (tap to add)",
+   "ui_only_left": "Only {n} left",
+   "ui_sold_out": "Sold out",
+   "addr_pick": "Where should we deliver? Please choose an address below."
+  },
+  "hi": {
+   "hello": "ठीक है, हम हिन्दी में बात करेंगे। अपनी किराने की सूची भेजें, जैसे: 2 किलो टमाटर, 1 दर्जन अंडे। सूची पूरी होने पर 'बस' लिखें।",
+   "order_h": "अब तक आपकी कार्ट:",
+   "total": "कुल",
+   "delivery": "डिलीवरी",
+   "partial": "(सीमित स्टॉक)",
+   "oos": "क्षमा करें, अभी उपलब्ध नहीं: {items}। आपकी अपडेट की गई कार्ट:",
+   "unk": "हमारे स्टोर में नहीं",
+   "ask_confirm": "ऑर्डर देने के लिए 'हाँ' लिखें, या 'रद्द' लिखें।",
+   "cancelled": "ऑर्डर रद्द हो गया। नई सूची कभी भी भेजें।",
+   "expired": "15 मिनट की होल्ड अवधि खत्म हो गई और सामान छोड़ दिया गया। कृपया ऑर्डर दोबारा भेजें।",
+   "none": "क्षमा करें, ये सामान हमारे स्टोर में नहीं मिला।",
+   "pay_wait": "कृपया ऊपर दिए लिंक से भुगतान करें, या 'रद्द' लिखें।",
+   "pay_here": "दाईं ओर भुगतान बटन दबाएँ।",
+   "invoice": "इनवॉइस",
+   "pay_link": "भुगतान (UPI)",
+   "hold": "सामान 15 मिनट के लिए रोका गया है।",
+   "paid": "{id} का भुगतान मिल गया। QuickPick से खरीदारी के लिए धन्यवाद! हम आपका ऑर्डर पैक कर रहे हैं।",
+   "delivered": "डिलीवर हो गया। धन्यवाद!",
+   "today": "आज",
+   "tomorrow": "कल",
+   "morning": "सुबह",
+   "afternoon": "दोपहर",
+   "evening": "शाम",
+   "kg": "किलो",
+   "g": "ग्राम",
+   "dozen": "दर्जन",
+   "l": "लीटर",
+   "ml": "मिली",
+   "pc": "पैकेट",
+   "ui_shelf": "शेल्फ (लाइव स्टॉक)",
+   "ui_order": "आपका ऑर्डर",
+   "ui_delivery": "डिलीवरी",
+   "ui_owner": "दुकानदार व्यू",
+   "ui_pay": "UPI से भुगतान (डेमो)",
+   "ui_expire": "15 मिनट की होल्ड खत्म करें",
+   "ui_replay": "भुगतान इवेंट दोहराएँ",
+   "ui_send": "भेजें",
+   "ui_ph": "अपना ऑर्डर लिखें",
+   "ui_empty": "अभी कुछ नहीं। चैट में सूची भेजें।",
+   "ui_dup": "दोहराया गया इवेंट अनदेखा किया: दोबारा पैसे नहीं कटे।",
+   "ui_refund": "होल्ड खत्म होने के बाद भुगतान हुआ और स्टॉक बिक चुका था। रिफंड देय।",
+   "restock": "दोबारा मँगाएँ",
+   "left": "बचा",
+   "steps": [
+    "भुगतान हुआ",
+    "पैक हुआ",
+    "रास्ते में",
+    "डिलीवर हुआ"
+   ],
+   "stats": [
+    "भुगतान वाले ऑर्डर",
+    "कमाई",
+    "कम स्टॉक"
+   ],
+   "samples": [
+    [
+     "मिश्रित ऑर्डर",
+     "2 किलो टमाटर और 1 दर्जन अंडे कल शाम"
+    ],
+    [
+     "लहसुन जोड़ें",
+     "लहसुन जोड़ें"
+    ],
+    [
+     "ज़्यादा पनीर",
+     "5 किलो पनीर"
+    ],
+    [
+     "ज़्यादा टमाटर",
+     "6 किलो टमाटर"
+    ],
+    [
+     "सही मात्रा",
+     "सही मात्रा"
+    ],
+    [
+     "समय बदलें",
+     "समय बदलें कल 8 am"
+    ],
+    [
+     "पता बदलें",
+     "पता ऑफ़िस"
+    ]
+   ],
+   "cart_empty": "आपकी कार्ट खाली है। बताइए क्या चाहिए।",
+   "removed": "हटाया गया: {items}।",
+   "not_in_cart": "कार्ट में नहीं है: {items}।",
+   "fc_warn": "{n} लोगों के लिए ध्यान दें: {items} बर्बाद हो सकता है। 'सही मात्रा' लिखें, मैं कम कर दूँगा।",
+   "fc_done": "{n} लोगों के हिसाब से सही मात्रा कर दी। कम बर्बादी, और ₹{saved} की बचत।",
+   "fc_ok": "कम करने को कुछ नहीं। कार्ट {n} लोगों के लिए ठीक है।",
+   "people": "ठीक है, {n} लोगों के हिसाब से योजना बना रहा हूँ।",
+   "ui_fc": "फ्रेशनेस क्लॉक",
+   "ui_fc_sub": "बार दिखाता है कि आपका घर हर चीज़ कितने दिन में इस्तेमाल करेगा। रेखा बताती है कि वह कब तक ताज़ी रहेगी।",
+   "ui_people": "घर में लोग",
+   "ui_trim": "सही मात्रा करें",
+   "ui_fc_empty": "ताज़गी देखने के लिए सामान जोड़ें।",
+   "fc_use": "{d} दिन में इस्तेमाल करें",
+   "fc_first": "पहले इस्तेमाल करें",
+   "fc_waste": "बर्बाद हो सकता है",
+   "packed_msg": "ऑर्डर {id} पैक हो गया। हम डिलीवरी पार्टनर तय कर रहे हैं।",
+   "rider_msg": "{rider} आपका ऑर्डर लेकर निकल गए हैं। लगभग {eta} मिनट में पहुँचेंगे।",
+   "ui_rider": "डिलीवरी पार्टनर",
+   "ui_eta": "{eta} मिनट में पहुँचेंगे",
+   "ui_ff": "तेज़ चलाएँ (डेमो)",
+   "ui_wait_rider": "डिलीवरी पार्टनर तय हो रहा है…",
+   "resched_ok": "ठीक है। आपकी डिलीवरी अब {slot} है।",
+   "resched_ask": "कौन सा समय ठीक रहेगा? जैसे: समय बदलें कल 8 am, या तुरंत डिलीवरी के लिए: समय बदलें तुरंत।",
+   "resched_late": "आपका ऑर्डर रास्ते में है, इसलिए समय अब नहीं बदला जा सकता।",
+   "resched_none": "अभी बदलने के लिए कोई ऑर्डर नहीं है।",
+   "sched_msg": "{slot} के लिए तय। तब हम डिलीवरी पार्टनर तय करेंगे।",
+   "ui_resched": "डिलीवरी का समय बदलें",
+   "ui_update": "अपडेट करें",
+   "express_in": "एक्सप्रेस, लगभग {eta} मिनट में",
+   "deliver_to": "यहाँ डिलीवरी",
+   "addr_set": "{label} पर डिलीवरी: {loc} {pin}।",
+   "addr_far": "क्षमा करें, हम अभी {pin} पर डिलीवरी नहीं करते। कृपया दूसरा पता चुनें।",
+   "addr_list": "पता चुनें (नाम या नंबर लिखें):",
+   "ui_addr": "डिलीवरी पता",
+   "ui_speed": "डेमो गति",
+   "ui_skip": "अगले चरण पर जाएँ",
+   "ui_by": "{t} तक डिलीवरी",
+   "ui_now": "एक्सप्रेस (अभी)",
+   "ui_cust": "ग्राहक को दिखता है",
+   "ui_ownertag": "सिर्फ़ दुकानदार के लिए",
+   "ui_na": "अभी सेवा उपलब्ध नहीं",
+   "ask_more": "और सामान जोड़ें, या सूची पूरी होने पर 'बस' लिखें।",
+   "ask_time": "आपकी कार्ट तैयार है। डिलीवरी कब चाहिए? एक्सप्रेस (लगभग {eta} मिनट) या कोई समय, जैसे: कल 8 am।",
+   "chip_done": "बस इतना",
+   "chip_confirm": "ऑर्डर पक्का करें",
+   "chip_cancel": "रद्द करें",
+   "bill": "बिल",
+   "bill_no": "बिल नं.",
+   "bill_date": "तारीख़",
+   "bill_item": "सामान",
+   "bill_qty": "मात्रा",
+   "bill_rate": "दर",
+   "bill_amt": "राशि",
+   "bill_delivery": "डिलीवरी शुल्क",
+   "bill_free": "मुफ़्त",
+   "bill_paid": "UPI से भुगतान",
+   "bill_thanks": "QuickPick से खरीदारी करने के लिए धन्यवाद!",
+   "bill_thanks2": "हमें उम्मीद है कि आपका सामान ताज़ा और समय पर पहुँचेगा। जल्द फिर मिलेंगे।",
+   "bill_seal": "आधिकारिक मुहर",
+   "bill_note": "यह कंप्यूटर द्वारा बना बिल है, हस्ताक्षर आवश्यक नहीं।",
+   "bill_ready": "आपका बिल तैयार है। 'बिल देखें' दबाएँ।",
+   "ui_bill": "बिल देखें",
+   "ui_print": "प्रिंट / PDF सहेजें",
+   "ui_close": "बंद करें",
+   "addr_other": "अन्य (अपना पता लिखें)",
+   "addr_custom_ask": "कृपया अपना पूरा पता लिखें और अंत में 6 अंकों का पिनकोड दें, जैसे: {example}। हम पिनकोड {lo} से {hi} में डिलीवरी करते हैं।",
+   "ui_pdf": "बिल डाउनलोड करें (PDF)",
+   "bill_err": "यहाँ फ़ाइल सहेजी नहीं जा सकी। कृपया इस पेज को ब्राउज़र में खोलकर दोबारा कोशिश करें।",
+   "ui_tab_c": "ग्राहक व्यू",
+   "ui_ok": "ठीक है",
+   "ui_catalog": "सूची (जोड़ने के लिए दबाएँ)",
+   "ui_only_left": "सिर्फ़ {n} बचे",
+   "ui_sold_out": "खत्म",
+   "addr_pick": "डिलीवरी कहाँ करनी है? कृपया नीचे से पता चुनें।"
+  },
+  "ta": {
+   "hello": "சரி, தமிழில் தொடர்வோம். உங்கள் மளிகைப் பட்டியலை அனுப்புங்கள், எ.கா: 2 கிலோ தக்காளி, 1 டஜன் முட்டை. பட்டியல் முடிந்ததும் 'முடிந்தது' என்று அனுப்புங்கள்.",
+   "order_h": "இதுவரை உங்கள் கார்ட்:",
+   "total": "மொத்தம்",
+   "delivery": "டெலிவரி",
+   "partial": "(குறைந்த இருப்பு)",
+   "oos": "மன்னிக்கவும், இப்போது கிடைக்கவில்லை: {items}. புதுப்பிக்கப்பட்ட உங்கள் கார்ட்:",
+   "unk": "எங்கள் கடையில் இல்லை",
+   "ask_confirm": "ஆர்டர் செய்ய 'ஆம்' என்று அனுப்புங்கள், அல்லது 'ரத்து'.",
+   "cancelled": "ஆர்டர் ரத்து செய்யப்பட்டது. புதிய பட்டியலை எப்போது வேண்டுமானாலும் அனுப்புங்கள்.",
+   "expired": "15 நிமிட ஒதுக்கீடு முடிந்தது, பொருட்கள் விடுவிக்கப்பட்டன. மீண்டும் ஆர்டர் அனுப்புங்கள்.",
+   "none": "மன்னிக்கவும், அந்தப் பொருட்கள் எங்கள் கடையில் கிடைக்கவில்லை.",
+   "pay_wait": "மேலே உள்ள இணைப்பில் பணம் செலுத்துங்கள், அல்லது 'ரத்து' என்று அனுப்புங்கள்.",
+   "pay_here": "வலதுபுறம் உள்ள பணம் செலுத்து பொத்தானை அழுத்துங்கள்.",
+   "invoice": "இன்வாய்ஸ்",
+   "pay_link": "பணம் செலுத்த (UPI)",
+   "hold": "பொருட்கள் 15 நிமிடங்கள் ஒதுக்கப்பட்டுள்ளன.",
+   "paid": "{id} க்கான பணம் பெறப்பட்டது. QuickPick இல் வாங்கியதற்கு நன்றி! உங்கள் ஆர்டரை பேக் செய்கிறோம்.",
+   "delivered": "டெலிவரி ஆனது. நன்றி!",
+   "today": "இன்று",
+   "tomorrow": "நாளை",
+   "morning": "காலை",
+   "afternoon": "மதியம்",
+   "evening": "மாலை",
+   "kg": "கிலோ",
+   "g": "கிராம்",
+   "dozen": "டஜன்",
+   "l": "லிட்டர்",
+   "ml": "மிலி",
+   "pc": "பாக்கெட்",
+   "ui_shelf": "அலமாரி (நேரடி இருப்பு)",
+   "ui_order": "உங்கள் ஆர்டர்",
+   "ui_delivery": "டெலிவரி",
+   "ui_owner": "கடை உரிமையாளர் பார்வை",
+   "ui_pay": "UPI மூலம் செலுத்து (டெமோ)",
+   "ui_expire": "15 நிமிட ஒதுக்கீட்டை முடி",
+   "ui_replay": "பணம் செலுத்திய நிகழ்வை மீண்டும் அனுப்பு",
+   "ui_send": "அனுப்பு",
+   "ui_ph": "உங்கள் ஆர்டரை எழுதுங்கள்",
+   "ui_empty": "இன்னும் எதுவும் இல்லை. அரட்டையில் பட்டியலை அனுப்புங்கள்.",
+   "ui_dup": "மீண்டும் வந்த நிகழ்வு புறக்கணிக்கப்பட்டது: இருமுறை பணம் எடுக்கப்படவில்லை.",
+   "ui_refund": "ஒதுக்கீடு முடிந்த பின் பணம் செலுத்தப்பட்டது, இருப்பு தீர்ந்துவிட்டது. பணம் திரும்ப வேண்டும்.",
+   "restock": "மீண்டும் வாங்க",
+   "left": "உள்ளது",
+   "steps": [
+    "பணம் பெறப்பட்டது",
+    "பேக் ஆனது",
+    "வழியில்",
+    "டெலிவரி ஆனது"
+   ],
+   "stats": [
+    "செலுத்திய ஆர்டர்கள்",
+    "வருவாய்",
+    "குறைந்த இருப்பு"
+   ],
+   "samples": [
+    [
+     "கலவை ஆர்டர்",
+     "2 கிலோ தக்காளி, 1 டஜன் முட்டை நாளை மாலை"
+    ],
+    [
+     "பூண்டு சேர்",
+     "பூண்டு சேர்"
+    ],
+    [
+     "அதிக பனீர்",
+     "5 கிலோ பனீர்"
+    ],
+    [
+     "அதிக தக்காளி",
+     "6 கிலோ தக்காளி"
+    ],
+    [
+     "சரியான அளவு",
+     "சரியான அளவு"
+    ],
+    [
+     "நேரம் மாற்று",
+     "நேரம் மாற்று நாளை 8 am"
+    ],
+    [
+     "முகவரி",
+     "முகவரி அலுவலகம்"
+    ]
+   ],
+   "cart_empty": "உங்கள் கார்ட் காலியாக உள்ளது. என்ன வேண்டும் என்று சொல்லுங்கள்.",
+   "removed": "நீக்கப்பட்டது: {items}.",
+   "not_in_cart": "கார்ட்டில் இல்லை: {items}.",
+   "fc_warn": "{n} பேருக்கு கவனம்: {items} வீணாகலாம். 'சரியான அளவு' என்று அனுப்புங்கள், நான் குறைக்கிறேன்.",
+   "fc_done": "{n} பேருக்கு ஏற்ற அளவில் மாற்றினேன். வீண் குறைவு, ₹{saved} சேமிப்பு.",
+   "fc_ok": "குறைக்க எதுவும் இல்லை. கார்ட் {n} பேருக்குப் பொருத்தமாக உள்ளது.",
+   "people": "சரி, {n} பேருக்கு திட்டமிடுகிறேன்.",
+   "ui_fc": "ஃப்ரெஷ்னஸ் கடிகாரம்",
+   "ui_fc_sub": "பட்டை உங்கள் வீடு ஒவ்வொரு பொருளையும் எத்தனை நாளில் பயன்படுத்தும் என்பதைக் காட்டுகிறது. கோடு அது எப்போது வரை புதிதாக இருக்கும் என்பதைக் குறிக்கிறது.",
+   "ui_people": "வீட்டில் உள்ளவர்கள்",
+   "ui_trim": "சரியான அளவு",
+   "ui_fc_empty": "புதுமையைப் பார்க்க பொருட்களைச் சேர்க்கவும்.",
+   "fc_use": "{d} நாட்களுக்குள் பயன்படுத்துங்கள்",
+   "fc_first": "முதலில் பயன்படுத்துங்கள்",
+   "fc_waste": "வீணாகலாம்",
+   "packed_msg": "ஆர்டர் {id} பேக் ஆனது. டெலிவரி பார்ட்னரை நியமிக்கிறோம்.",
+   "rider_msg": "{rider} உங்கள் ஆர்டருடன் புறப்பட்டுவிட்டார். சுமார் {eta} நிமிடங்களில் வந்துவிடும்.",
+   "ui_rider": "டெலிவரி பார்ட்னர்",
+   "ui_eta": "{eta} நிமிடங்களில் வரும்",
+   "ui_ff": "வேகமாக்கு (டெமோ)",
+   "ui_wait_rider": "டெலிவரி பார்ட்னரை நியமிக்கிறோம்…",
+   "resched_ok": "சரி. உங்கள் டெலிவரி இப்போது {slot}.",
+   "resched_ask": "எந்த நேரம் வசதி? எ.கா: நேரம் மாற்று நாளை 8 am, அல்லது உடனடி டெலிவரிக்கு: நேரம் மாற்று உடனே.",
+   "resched_late": "உங்கள் ஆர்டர் ஏற்கனவே வழியில் உள்ளது, இப்போது நேரத்தை மாற்ற முடியாது.",
+   "resched_none": "மாற்றுவதற்கு இன்னும் ஆர்டர் இல்லை.",
+   "sched_msg": "{slot} க்கு திட்டமிடப்பட்டது. அப்போது டெலிவரி பார்ட்னரை நியமிப்போம்.",
+   "ui_resched": "டெலிவரி நேரத்தை மாற்று",
+   "ui_update": "புதுப்பி",
+   "express_in": "எக்ஸ்பிரஸ், சுமார் {eta} நிமிடங்களில்",
+   "deliver_to": "இங்கு டெலிவரி",
+   "addr_set": "{label} க்கு டெலிவரி: {loc} {pin}.",
+   "addr_far": "மன்னிக்கவும், {pin} க்கு இன்னும் டெலிவரி செய்வதில்லை. வேறு முகவரியைத் தேர்ந்தெடுங்கள்.",
+   "addr_list": "முகவரியைத் தேர்ந்தெடுங்கள் (பெயர் அல்லது எண் அனுப்புங்கள்):",
+   "ui_addr": "டெலிவரி முகவரி",
+   "ui_speed": "டெமோ வேகம்",
+   "ui_skip": "அடுத்த நிலைக்குச் செல்",
+   "ui_by": "{t} க்குள் டெலிவரி",
+   "ui_now": "எக்ஸ்பிரஸ் (இப்போது)",
+   "ui_cust": "வாடிக்கையாளருக்குத் தெரியும்",
+   "ui_ownertag": "கடை உரிமையாளருக்கு மட்டும்",
+   "ui_na": "இன்னும் சேவை இல்லை",
+   "ask_more": "மேலும் பொருட்களைச் சேர்க்கலாம், அல்லது பட்டியல் முடிந்ததும் 'முடிந்தது' என்று அனுப்புங்கள்.",
+   "ask_time": "உங்கள் கார்ட் தயார். எப்போது டெலிவரி வேண்டும்? எக்ஸ்பிரஸ் (சுமார் {eta} நிமிடம்) அல்லது நேரம், எ.கா: நாளை 8 am.",
+   "chip_done": "அவ்வளவுதான்",
+   "chip_confirm": "ஆர்டரை உறுதி செய்",
+   "chip_cancel": "ரத்து செய்",
+   "bill": "பில்",
+   "bill_no": "பில் எண்",
+   "bill_date": "தேதி",
+   "bill_item": "பொருள்",
+   "bill_qty": "அளவு",
+   "bill_rate": "விலை",
+   "bill_amt": "தொகை",
+   "bill_delivery": "டெலிவரி கட்டணம்",
+   "bill_free": "இலவசம்",
+   "bill_paid": "UPI மூலம் செலுத்தப்பட்டது",
+   "bill_thanks": "QuickPick இல் வாங்கியதற்கு நன்றி!",
+   "bill_thanks2": "உங்கள் மளிகைப் பொருட்கள் புதிதாகவும் சரியான நேரத்திலும் வந்து சேரும் என நம்புகிறோம். மீண்டும் சந்திப்போம்.",
+   "bill_seal": "அதிகாரப்பூர்வ முத்திரை",
+   "bill_note": "இது கணினியில் உருவாக்கப்பட்ட பில், கையொப்பம் தேவையில்லை.",
+   "bill_ready": "உங்கள் பில் தயார். 'பில்லைப் பார்' அழுத்துங்கள்.",
+   "ui_bill": "பில்லைப் பார்",
+   "ui_print": "அச்சிடு / PDF சேமி",
+   "ui_close": "மூடு",
+   "addr_other": "மற்றவை (என் முகவரியை எழுதுகிறேன்)",
+   "addr_custom_ask": "உங்கள் முழு முகவரியை எழுதி, இறுதியில் 6 இலக்க பின்கோடு கொடுங்கள், எ.கா: {example}. நாங்கள் பின்கோடு {lo} முதல் {hi} வரை டெலிவரி செய்கிறோம்.",
+   "ui_pdf": "பில்லைப் பதிவிறக்கு (PDF)",
+   "bill_err": "இங்கே கோப்பைச் சேமிக்க முடியவில்லை. இந்தப் பக்கத்தை உலாவியில் திறந்து மீண்டும் முயலுங்கள்.",
+   "ui_tab_c": "வாடிக்கையாளர் பார்வை",
+   "ui_ok": "சரி",
+   "ui_catalog": "பட்டியல் (சேர்க்கத் தட்டவும்)",
+   "ui_only_left": "{n} மட்டுமே உள்ளது",
+   "ui_sold_out": "தீர்ந்தது",
+   "addr_pick": "எங்கே டெலிவரி செய்ய வேண்டும்? கீழே முகவரியைத் தேர்ந்தெடுங்கள்."
+  }
+ },
+ "fresh": {
+  "TOM": [
+   6,
+   0.1
+  ],
+  "ONI": [
+   30,
+   0.08
+  ],
+  "POT": [
+   30,
+   0.1
+  ],
+  "CAR": [
+   14,
+   0.06
+  ],
+  "SPI": [
+   2,
+   0.06
+  ],
+  "CHI": [
+   7,
+   0.01
+  ],
+  "GAR": [
+   60,
+   0.01
+  ],
+  "GIN": [
+   30,
+   0.01
+  ],
+  "BAN": [
+   4,
+   0.08
+  ],
+  "APP": [
+   14,
+   0.1
+  ],
+  "ORA": [
+   10,
+   0.1
+  ],
+  "LEM": [
+   14,
+   0.05
+  ],
+  "MLK": [
+   3,
+   0.25
+  ],
+  "CUR": [
+   5,
+   0.08
+  ],
+  "BUT": [
+   60,
+   0.01
+  ],
+  "PAN": [
+   4,
+   0.06
+  ],
+  "EGG": [
+   21,
+   0.08
+  ],
+  "RIC": [
+   365,
+   0.1
+  ],
+  "FLO": [
+   180,
+   0.1
+  ],
+  "DAL": [
+   365,
+   0.05
+  ],
+  "SUG": [
+   365,
+   0.05
+  ],
+  "SAL": [
+   365,
+   0.01
+  ],
+  "OIL": [
+   180,
+   0.03
+  ],
+  "TEA": [
+   365,
+   0.005
+  ],
+  "COF": [
+   365,
+   0.004
+  ],
+  "BRD": [
+   3,
+   0.15
+  ],
+  "BIS": [
+   90,
+   0.2
+  ],
+  "NOO": [
+   180,
+   0.1
+  ]
+ },
+ "riders": [
+  "Daniel",
+  "Emma",
+  "Michael",
+  "Olivia"
+ ],
+ "regions": {
+  "en": {
+   "city": "Greenfield",
+   "hub": "QuickPick Hub, Maple Heights, Greenfield 999101",
+   "range": [
+    999100,
+    999499
+   ],
+   "zones": {
+    "999101": 1.2,
+    "999204": 3.8,
+    "999307": 5.5,
+    "999412": 8.5
+   },
+   "example": "Flat 5, Lake View Road, 999250",
+   "addresses": [
+    [
+     "home",
+     "Home",
+     "घर",
+     "வீடு",
+     "Flat 402, Maple Heights Tower B",
+     "Maple Heights",
+     "999101"
+    ],
+    [
+     "work",
+     "Work",
+     "ऑफ़िस",
+     "அலுவலகம்",
+     "Block C, Riverside Tech Park",
+     "Riverside",
+     "999204"
+    ],
+    [
+     "parents",
+     "Parents",
+     "माता-पिता",
+     "பெற்றோர்",
+     "12 Cedar Lane",
+     "Cedar Gardens",
+     "999307"
+    ],
+    [
+     "friend",
+     "Friend's place",
+     "दोस्त का घर",
+     "நண்பர் வீடு",
+     "7 Orchard Road",
+     "Orchard Lane",
+     "999412"
+    ],
+    [
+     "weekend",
+     "Weekend house",
+     "वीकेंड हाउस",
+     "வார இறுதி வீடு",
+     "Villa 9, Hilltop Villas",
+     "Hilltop",
+     "999990"
+    ]
+   ]
+  },
+  "hi": {
+   "city": "दिल्ली",
+   "hub": "QuickPick हब, रोहिणी, दिल्ली 110085",
+   "range": [
+    110001,
+    110096
+   ],
+   "zones": {
+    "110085": 1.2,
+    "110001": 3.8,
+    "110024": 5.5,
+    "110075": 8.5
+   },
+   "example": "फ्लैट 5, सेक्टर 7, रोहिणी, 110085",
+   "addresses": [
+    [
+     "home",
+     "Home",
+     "घर",
+     "வீடு",
+     "फ्लैट 402, सेक्टर 15",
+     "रोहिणी",
+     "110085"
+    ],
+    [
+     "work",
+     "Work",
+     "ऑफ़िस",
+     "அலுவலகம்",
+     "ब्लॉक सी, बाराखंबा रोड",
+     "कनॉट प्लेस",
+     "110001"
+    ],
+    [
+     "parents",
+     "Parents",
+     "माता-पिता",
+     "பெற்றோர்",
+     "12, मेन मार्केट रोड",
+     "लाजपत नगर",
+     "110024"
+    ],
+    [
+     "friend",
+     "Friend's place",
+     "दोस्त का घर",
+     "நண்பர் வீடு",
+     "7, सेक्टर 10",
+     "द्वारका",
+     "110075"
+    ],
+    [
+     "weekend",
+     "Weekend house",
+     "वीकेंड हाउस",
+     "வார இறுதி வீடு",
+     "विला 9, सूरजकुंड रोड",
+     "फरीदाबाद",
+     "121001"
+    ]
+   ]
+  },
+  "ta": {
+   "city": "கோயம்புத்தூர்",
+   "hub": "QuickPick மையம், ஆர்.எஸ். புரம், கோயம்புத்தூர் 641002",
+   "range": [
+    641001,
+    641050
+   ],
+   "zones": {
+    "641002": 1.2,
+    "641004": 3.8,
+    "641011": 5.5,
+    "641012": 8.5
+   },
+   "example": "ஃபிளாட் 5, ஆர்.எஸ். புரம், 641002",
+   "addresses": [
+    [
+     "home",
+     "Home",
+     "घर",
+     "வீடு",
+     "ஃபிளாட் 402, டி.வி. சாமி சாலை",
+     "ஆர்.எஸ். புரம்",
+     "641002"
+    ],
+    [
+     "work",
+     "Work",
+     "ऑफ़िस",
+     "அலுவலகம்",
+     "பிளாக் சி, அவினாசி சாலை",
+     "பீளமேடு",
+     "641004"
+    ],
+    [
+     "parents",
+     "Parents",
+     "माता-पिता",
+     "பெற்றோர்",
+     "12, சாய்பாபா காலனி சாலை",
+     "சாய்பாபா காலனி",
+     "641011"
+    ],
+    [
+     "friend",
+     "Friend's place",
+     "दोस्त का घर",
+     "நண்பர் வீடு",
+     "7, நூறடி சாலை",
+     "காந்திபுரம்",
+     "641012"
+    ],
+    [
+     "weekend",
+     "Weekend house",
+     "वीकेंड हाउस",
+     "வார இறுதி வீடு",
+     "வில்லா 9, கோத்தகிரி சாலை",
+     "ஊட்டி",
+     "643001"
+    ]
+   ]
+  }
+ }
+}
